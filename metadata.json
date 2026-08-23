@@ -1,0 +1,6 @@
+{
+  "name": "HEALTHGRID AI - Federated Healthcare Intelligence",
+  "description": "National-scale federated healthcare resource and supply-chain intelligence platform with AI forecasting, digital twins, emergency simulation, and cross-node optimization.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
